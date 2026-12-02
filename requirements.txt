@@ -1,6 +1,7 @@
 numpy
 scipy
 matplotlib
+pandas
 pillow
 pywavelets
 jupyter
